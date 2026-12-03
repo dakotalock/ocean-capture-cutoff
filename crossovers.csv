@@ -1,0 +1,11 @@
+kind,lower_mode,higher_mode,realization,threshold_kg_CO2e_kWh
+synthetic,off,25 percent,0.7,0.808674562
+synthetic,off,50 percent,0.7,0.588126955
+synthetic,off,75 percent,0.7,0.485204737
+synthetic,off,90 percent,0.7,0.363903553
+synthetic,25 percent,50 percent,0.7,0.462099750
+synthetic,25 percent,75 percent,0.7,0.404337281
+synthetic,25 percent,90 percent,0.7,0.300364837
+synthetic,50 percent,75 percent,0.7,0.359410917
+synthetic,50 percent,90 percent,0.7,0.246453200
+synthetic,75 percent,90 percent,0.7,0.161734913
